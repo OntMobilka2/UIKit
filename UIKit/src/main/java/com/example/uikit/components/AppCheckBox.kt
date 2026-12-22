@@ -7,6 +7,13 @@ import androidx.compose.ui.tooling.preview.Preview
 import com.example.uikit.theme.PinkEnd
 import com.example.uikit.theme.White
 
+
+/**
+ * Универсальный компонент CheckBox.
+ *
+ * Дата создания: 22-12-2026
+ * Автор создания: Участник №1
+ */
 @Preview(showBackground = true)
 @Composable
 fun PRAppCheckBox(){
