@@ -1,5 +1,6 @@
 package com.example.uikit.theme
 
+import android.hardware.lights.Light
 import android.util.EventLogTags
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -21,6 +22,8 @@ val CardString = Color(0xFFF2F2F2)
 
 val PinkStart = Color(0xFFFF6480)
 val PinkEnd = Color(0xFFF22E63)
+
+val LightPink = Color(0xFFFFD1DC)
 
 val PinkGradient = Brush.linearGradient(listOf(PinkStart, PinkEnd))
 
