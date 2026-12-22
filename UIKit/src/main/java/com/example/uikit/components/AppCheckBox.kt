@@ -1,5 +1,6 @@
 package com.example.uikit.components
 
+import android.util.Log
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.CheckboxDefaults
 import androidx.compose.runtime.Composable
@@ -33,6 +34,7 @@ fun AppCheckbox(
     Checkbox(
         checked = checked,
         onCheckedChange = { newValue ->
+            Log.i("CheckBox", "[CheckBox] - изменение ссотояния CheckBox на $newValue ")
             onCheckedChange(newValue)
         },
         colors = CheckboxDefaults.colors(
@@ -40,6 +42,5 @@ fun AppCheckbox(
             checkmarkColor = White,
             uncheckedColor = PinkEnd
         ),
-
-        )
+    )
 }
