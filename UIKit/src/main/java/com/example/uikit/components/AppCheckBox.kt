@@ -13,7 +13,7 @@ import com.example.uikit.theme.White
  * Универсальный компонент CheckBox.
  *
  * Дата создания: 22-12-2026
- * Автор создания: Участник №1
+ * Автор создания: Участник №2
  */
 @Preview(showBackground = true)
 @Composable

@@ -17,6 +17,13 @@ import androidx.compose.ui.unit.dp
 import com.example.uikit.theme.LightPink
 import com.example.uikit.theme.PinkEnd
 
+/**
+ * Универсальный компонент Circle.
+ *
+ * Дата создания: 22-12-2026
+ * Автор создания: Участник №2
+ */
+
 @Preview(showBackground = true)
 @Composable
 fun PRAppCircle(){
